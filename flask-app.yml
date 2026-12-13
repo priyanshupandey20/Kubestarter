@@ -1,0 +1,14 @@
+kind: Pod
+apiVersion: v1
+
+metadata:
+  name: flask-app
+  namespace: flask-app
+
+spec:
+  containers:
+    - name: flask-app
+      image: pandey17/github-actions-app:latest
+      ports:
+        - containerPort: 80
+
